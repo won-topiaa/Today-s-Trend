@@ -1,67 +1,67 @@
 {
-  "updated": "2026-11-29T14:42:20.099Z",
+  "updated": "2026-11-29T23:27:37.674Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-11-29T14:42:20.099Z",
+      "fetched": "2026-11-29T23:27:37.674Z",
       "items": [
         {
-          "title": "채권",
+          "title": "갓세븐 마크",
+          "traffic": "200+",
+          "context": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\""
+        },
+        {
+          "title": "정준하",
+          "traffic": "500+",
+          "context": "정준하 \"14살 아들, 지드래곤 '좋아요' 받고 기획사 연락 쏟아져\" - 머니투데이"
+        },
+        {
+          "title": "트와이스",
           "traffic": "100+",
-          "context": "[충북소식] 중소기업 외상대금 보험료 최대 200만원 지원"
+          "context": "트와이스 미나, 끈 하나로 아찔한 뒤태…파격 백리스 [DA★]"
         },
         {
-          "title": "크리스털 팰리스 대 헐 시티",
+          "title": "골프",
+          "traffic": "1000+",
+          "context": "16년 만의 우승 앤서니 김 \"얼굴 뼈 녹아 오른쪽 시력 40%만 남아\""
+        },
+        {
+          "title": "김천시",
+          "traffic": "100+",
+          "context": "MZ들 김천하면 김밥천국 떠오른다…덕분에 ‘도시 평판’ 3위"
+        },
+        {
+          "title": "브레인악셀",
           "traffic": "500+",
-          "context": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head"
+          "context": "“리트만점자, 12000원 올린 ‘브레인 악셀’ 중판 발행하려 했다”"
         },
         {
-          "title": "사수올로 대 나폴리",
-          "traffic": "500+",
-          "context": "[𝙇𝙄𝙑𝙀𝙎𝙏𝙍𝙀𝘼𝙈𝙨] Sunderland VS Tottenham Hotspur Live Free Score Updates, Stats and Soccer Football Play-by-Play 2026"
-        },
-        {
-          "title": "선덜랜드 대 토트넘",
-          "traffic": "20000+",
-          "context": "경기 프리뷰: 선덜랜드 vs 토트넘, 11월 29일 21시 05분: 약팀을 압도하는 경기."
-        },
-        {
-          "title": "멸망전",
+          "title": "한화에어로스페이스",
           "traffic": "200+",
+          "context": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'"
+        },
+        {
+          "title": "그래픽 처리 장치",
+          "traffic": "100+",
           "context": null
         },
         {
-          "title": "티빙",
-          "traffic": "2000+",
-          "context": "[주말의 OTT]위험한 거래"
-        },
-        {
-          "title": "오은영 리포트 - 결혼지옥",
-          "traffic": "500+",
-          "context": null
-        },
-        {
-          "title": "everton đấu với liverpool",
+          "title": "thứ hạng của arsenal gặp man city",
           "traffic": "200+",
-          "context": "Everton 1-1 Liverpool: Isak lạc lõng"
+          "context": "TRỰC TIẾPTrực tiếp Arsenal vs Manchester City: Arsenal nhỉnh hơn trước Manchester City, chưa có bàn thắng"
         },
         {
-          "title": "tvn",
+          "title": "비행기",
           "traffic": "200+",
-          "context": "Kilkadziesiąt odejść ze stacji newsowej nowego właściciela TVN. \"Wydarzenie na skalę zagłady\""
-        },
-        {
-          "title": "스완지 시티 대 카디프",
-          "traffic": "500+",
-          "context": "Championship LIVE: Swansea City vs Cardiff City - score, lineups, commentary & updates"
+          "context": "“여진만 100회 이상”…미국 LA서 대규모 지진 발생 우려도"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-11-29T14:42:20.099Z",
+      "fetched": "2026-11-29T23:27:37.674Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-11-29T14:42:20.099Z",
+      "fetched": "2026-11-29T23:27:37.674Z",
       "items": [
         {
           "title": "문화방송",
