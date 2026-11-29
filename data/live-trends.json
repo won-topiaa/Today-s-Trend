@@ -1,67 +1,67 @@
 {
-  "updated": "2026-11-28T23:04:00.369Z",
+  "updated": "2026-11-29T04:26:56.977Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-11-28T23:04:00.369Z",
+      "fetched": "2026-11-29T04:26:56.977Z",
       "items": [
         {
-          "title": "la liga",
+          "title": "대치동",
+          "traffic": "2000+",
+          "context": "휴일 아침 대치동 아파트 화재… 70대 부부 사망"
+        },
+        {
+          "title": "멧돼지",
           "traffic": "200+",
-          "context": "Preview: Real Madrid vs Alaves - prediction, team news, lineups"
+          "context": "야산서 묘지 돌보던 60대 2명, 멧돼지에 물려 병원 이송"
         },
         {
-          "title": "별자리",
-          "traffic": "5000+",
-          "context": "[오늘의 운세] 2026년 11월 28일 띠별 운세"
-        },
-        {
-          "title": "реал мадрид – алавес",
-          "traffic": "100+",
-          "context": "«Реал» проиграл «Алавесу» в матче Ла Лиги, Беллингема удалили после видеопросмотра"
-        },
-        {
-          "title": "신발",
+          "title": "인도네시아",
           "traffic": "200+",
-          "context": "지하철 의자에 신발 신고 발 올린 아이…옆자리 엄마는 통화 중"
+          "context": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황"
         },
         {
-          "title": "real madrid đấu với alavés",
-          "traffic": "100+",
-          "context": "Video bóng đá Real Madrid - Alaves: Thẻ đỏ & kịch bản khó tin (La Liga)"
-        },
-        {
-          "title": "강릉시",
-          "traffic": "200+",
-          "context": "김치에 버무린 온정으로 따듯한 겨울…금천, 김장 나눔 행사"
-        },
-        {
-          "title": "건설업",
-          "traffic": "200+",
-          "context": "“중처법 걱정말고, 저한테 맡기세요”…건설현장 누비는 ‘피지컬 AI’ 살펴보니"
-        },
-        {
-          "title": "신인감독 김연경 2",
-          "traffic": "100+",
-          "context": "김연경, 베트남 최강팀과 정면승부…황연주 “어떻게든 잡고 가겠다”(‘신인감독2’)"
-        },
-        {
-          "title": "xrp 레저",
+          "title": "충청남도",
           "traffic": "500+",
-          "context": "엑스알피(리플), 결제망 확대가 반등 이끌까…XRP 연말 투자심리 시험대"
+          "context": "충남교육청, 유아교육위원회 개최…내년 정책 방향 논의"
         },
         {
-          "title": "사장님 귀는 당나귀 귀",
+          "title": "소비자",
           "traffic": "100+",
-          "context": "‘연매출 500억’ 박미희, 주민 40명에 수육 100인분 (사당귀)"
+          "context": "단양군, 수능 마친 고3에 소비자교육…온라인·금융 피해 대처법"
+        },
+        {
+          "title": "김영광",
+          "traffic": "200+",
+          "context": "\"택시기사님께 죄송\" 김영광 복귀…'보복운전' 판단 엇갈린 이유"
+        },
+        {
+          "title": "이정훈",
+          "traffic": "200+",
+          "context": null
+        },
+        {
+          "title": "정상빈",
+          "traffic": "100+",
+          "context": "손흥민, 벼랑 끝 LAFC 위해 2골 폭발...전반 7분·22분 연달아 득점"
+        },
+        {
+          "title": "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
+          "traffic": "500+",
+          "context": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰"
+        },
+        {
+          "title": "tsmc",
+          "traffic": "100+",
+          "context": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-11-28T23:04:00.369Z",
+      "fetched": "2026-11-29T04:26:56.977Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-11-28T23:04:00.369Z",
+      "fetched": "2026-11-29T04:26:56.977Z",
       "items": [
         {
           "title": "문화방송",
