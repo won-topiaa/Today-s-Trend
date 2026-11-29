@@ -1,67 +1,67 @@
 {
-  "updated": "2026-11-29T04:26:56.977Z",
+  "updated": "2026-11-29T14:42:20.099Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-11-29T04:26:56.977Z",
+      "fetched": "2026-11-29T14:42:20.099Z",
       "items": [
         {
-          "title": "대치동",
-          "traffic": "2000+",
-          "context": "휴일 아침 대치동 아파트 화재… 70대 부부 사망"
-        },
-        {
-          "title": "멧돼지",
-          "traffic": "200+",
-          "context": "야산서 묘지 돌보던 60대 2명, 멧돼지에 물려 병원 이송"
-        },
-        {
-          "title": "인도네시아",
-          "traffic": "200+",
-          "context": "물가 얼마나 심각하길래 충격적 인도네시아 서민들 근황"
-        },
-        {
-          "title": "충청남도",
-          "traffic": "500+",
-          "context": "충남교육청, 유아교육위원회 개최…내년 정책 방향 논의"
-        },
-        {
-          "title": "소비자",
+          "title": "채권",
           "traffic": "100+",
-          "context": "단양군, 수능 마친 고3에 소비자교육…온라인·금융 피해 대처법"
+          "context": "[충북소식] 중소기업 외상대금 보험료 최대 200만원 지원"
         },
         {
-          "title": "김영광",
-          "traffic": "200+",
-          "context": "\"택시기사님께 죄송\" 김영광 복귀…'보복운전' 판단 엇갈린 이유"
+          "title": "크리스털 팰리스 대 헐 시티",
+          "traffic": "500+",
+          "context": "Crystal Palace vs Hull City: Premier League preview, team news, stats & head-to-head"
         },
         {
-          "title": "이정훈",
+          "title": "사수올로 대 나폴리",
+          "traffic": "500+",
+          "context": "[𝙇𝙄𝙑𝙀𝙎𝙏𝙍𝙀𝘼𝙈𝙨] Sunderland VS Tottenham Hotspur Live Free Score Updates, Stats and Soccer Football Play-by-Play 2026"
+        },
+        {
+          "title": "선덜랜드 대 토트넘",
+          "traffic": "20000+",
+          "context": "경기 프리뷰: 선덜랜드 vs 토트넘, 11월 29일 21시 05분: 약팀을 압도하는 경기."
+        },
+        {
+          "title": "멸망전",
           "traffic": "200+",
           "context": null
         },
         {
-          "title": "정상빈",
-          "traffic": "100+",
-          "context": "손흥민, 벼랑 끝 LAFC 위해 2골 폭발...전반 7분·22분 연달아 득점"
+          "title": "티빙",
+          "traffic": "2000+",
+          "context": "[주말의 OTT]위험한 거래"
         },
         {
-          "title": "최근 북한의 군사분계선 침범과 우라늄 농축 시설 공개에 대한 최신 뉴스 알려줘",
+          "title": "오은영 리포트 - 결혼지옥",
           "traffic": "500+",
-          "context": "[한반도브리핑] 외교·안보 '자주파' 동반 퇴진…김정은, 핵시설 시찰"
+          "context": null
         },
         {
-          "title": "tsmc",
-          "traffic": "100+",
-          "context": "Trump to break ground on massive Arizona chip plant expansion expected to support 21,000 jobs"
+          "title": "everton đấu với liverpool",
+          "traffic": "200+",
+          "context": "Everton 1-1 Liverpool: Isak lạc lõng"
+        },
+        {
+          "title": "tvn",
+          "traffic": "200+",
+          "context": "Kilkadziesiąt odejść ze stacji newsowej nowego właściciela TVN. \"Wydarzenie na skalę zagłady\""
+        },
+        {
+          "title": "스완지 시티 대 카디프",
+          "traffic": "500+",
+          "context": "Championship LIVE: Swansea City vs Cardiff City - score, lineups, commentary & updates"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-11-29T04:26:56.977Z",
+      "fetched": "2026-11-29T14:42:20.099Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-11-29T04:26:56.977Z",
+      "fetched": "2026-11-29T14:42:20.099Z",
       "items": [
         {
           "title": "문화방송",
-          "views": 14143
+          "views": 13940
         },
         {
           "title": "한국방송공사",
-          "views": 8587
+          "views": 8576
+        },
+        {
+          "title": "이해욱 (1968년)",
+          "views": 6282
+        },
+        {
+          "title": "DL그룹",
+          "views": 5816
         },
         {
           "title": "한국교육방송공사",
-          "views": 4857
-        },
-        {
-          "title": "남경필",
-          "views": 4325
+          "views": 5418
         },
         {
           "title": "강금실",
-          "views": 3487
+          "views": 3574
         },
         {
-          "title": "박홍근 (정치인)",
-          "views": 2690
+          "title": "남경필",
+          "views": 3444
         },
         {
-          "title": "한준호 (정치인)",
-          "views": 2304
+          "title": "문무왕",
+          "views": 2620
         },
         {
-          "title": "김혜자",
-          "views": 2226
+          "title": "장나라",
+          "views": 2596
         },
         {
-          "title": "지수 (가수)",
-          "views": 2060
-        },
-        {
-          "title": "최민희 (1960년)",
-          "views": 1875
+          "title": "한국사능력검정시험",
+          "views": 2078
         }
       ]
     }
