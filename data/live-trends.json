@@ -1,60 +1,60 @@
 {
-  "updated": "2026-11-29T23:27:37.674Z",
+  "updated": "2026-11-30T04:57:13.612Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-11-29T23:27:37.674Z",
+      "fetched": "2026-11-30T04:57:13.612Z",
       "items": [
         {
-          "title": "갓세븐 마크",
-          "traffic": "200+",
-          "context": "갓세븐 마크, 깜짝 결혼 발표…\"소중한 사람과 인생 함께하기로\""
-        },
-        {
-          "title": "정준하",
+          "title": "김장훈",
           "traffic": "500+",
-          "context": "정준하 \"14살 아들, 지드래곤 '좋아요' 받고 기획사 연락 쏟아져\" - 머니투데이"
+          "context": "200억 기부 김장훈 \"전 재산 3000만원\"…네티즌 \"설마\""
         },
         {
-          "title": "트와이스",
+          "title": "포브스",
           "traffic": "100+",
-          "context": "트와이스 미나, 끈 하나로 아찔한 뒤태…파격 백리스 [DA★]"
+          "context": "암호화폐 3대 스타트업 실패…포브스 ‘불명예의 전당' 선정"
         },
         {
-          "title": "골프",
+          "title": "warriors vs clippers",
+          "traffic": "100+",
+          "context": "Warriors Face Clippers as Curry Absence Exposes Roster Problems"
+        },
+        {
+          "title": "체포",
+          "traffic": "2000+",
+          "context": "한양대 논술고사서 ‘초소형 카메라’ 걸렸다···경찰, 부정행위 혐의 수험생 수사 중"
+        },
+        {
+          "title": "파산",
+          "traffic": "200+",
+          "context": "美 유나이티드피델리티은행 파산…퍼스트시티즌스가 예금·자산 인수"
+        },
+        {
+          "title": "농구",
           "traffic": "1000+",
-          "context": "16년 만의 우승 앤서니 김 \"얼굴 뼈 녹아 오른쪽 시력 40%만 남아\""
+          "context": "‘통한의 2초’ 남자 농구 대표팀 사우디에 역전패"
         },
         {
-          "title": "김천시",
-          "traffic": "100+",
-          "context": "MZ들 김천하면 김밥천국 떠오른다…덕분에 ‘도시 평판’ 3위"
+          "title": "손태영",
+          "traffic": "1000+",
+          "context": "손태영, 권상우 판박이 아들에 \"듬직해…피로가 녹아\""
         },
         {
-          "title": "브레인악셀",
+          "title": "세종중학교",
+          "traffic": "5000+",
+          "context": "[속보] 교직원 피습 세종시 중학교, 전교생 귀가 조치"
+        },
+        {
+          "title": "윤이나",
+          "traffic": "2000+",
+          "context": "윤이나, 281야드 폭발…WTGL 최고 볼 스피드 기록에도 보스턴은 패배"
+        },
+        {
+          "title": "키움증권",
           "traffic": "500+",
-          "context": "“리트만점자, 12000원 올린 ‘브레인 악셀’ 중판 발행하려 했다”"
-        },
-        {
-          "title": "한화에어로스페이스",
-          "traffic": "200+",
-          "context": "한화에어로도 AI DC 시장 뛰어든 이유…무기 다음은 '군 데이터'"
-        },
-        {
-          "title": "그래픽 처리 장치",
-          "traffic": "100+",
-          "context": null
-        },
-        {
-          "title": "thứ hạng của arsenal gặp man city",
-          "traffic": "200+",
-          "context": "TRỰC TIẾPTrực tiếp Arsenal vs Manchester City: Arsenal nhỉnh hơn trước Manchester City, chưa có bàn thắng"
-        },
-        {
-          "title": "비행기",
-          "traffic": "200+",
-          "context": "“여진만 100회 이상”…미국 LA서 대규모 지진 발생 우려도"
+          "context": "증안펀드, 오늘부터 기존 10.7조원 납입…\"규모 추가 확대\""
         }
       ]
     },
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-11-29T23:27:37.674Z",
+      "fetched": "2026-11-30T04:57:13.612Z",
       "items": [
         {
           "title": "문화방송",
