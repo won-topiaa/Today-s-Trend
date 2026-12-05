@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-05T05:03:08.306Z",
+  "updated": "2026-12-05T14:51:26.456Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-05T05:03:08.306Z",
+      "fetched": "2026-12-05T14:51:26.456Z",
       "items": [
         {
-          "title": "캐디",
-          "traffic": "2000+",
-          "context": "\"골프장 갈 때마다 15만원씩 냈는데\"…캐디피 시장 '술렁' [프라이스&]"
-        },
-        {
-          "title": "오픈ai",
-          "traffic": "5000+",
-          "context": "\"젠슨 황 없으면 엔비디아도 없어\"‥주가 급락"
-        },
-        {
-          "title": "재건축",
-          "traffic": "2000+",
-          "context": "재건축 ‘다수결의 함정’…상가 소유자 차별 시 ‘부메랑’[똑똑한부동산]"
-        },
-        {
-          "title": "르브론 제임스",
+          "title": "엄지원",
           "traffic": "100+",
-          "context": "르브론 28득점에도 주인공은 위긴스! 4쿼터에만 18득점 집중→애틀랜타, 필라델피아 꺾고 NBA컵 4강행"
+          "context": "“구자욱 선수와 밥도 먹었다”…엄지원, 삼성 12년 만의 우승 뒤풀이 참석 인증 (아는형님)"
         },
         {
-          "title": "블리자드 엔터테인먼트",
+          "title": "뉴욕",
           "traffic": "200+",
-          "context": null
+          "context": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져"
         },
         {
-          "title": "어머니",
-          "traffic": "10000+",
-          "context": "연락도 안 되던 큰형, 엄마 장례식 끝나자 수억원 빼갔다…\"집도 내 것\""
+          "title": "지예은",
+          "traffic": "200+",
+          "context": "지예은, 바타와 결혼 앞두고 좋은 소식 전했다… ‘올해의 인기스타상’ 수상[Oh!쎈 이슈]"
         },
         {
-          "title": "전북특별자치도교육청",
+          "title": "브리스틀 시티 대 스완지 시티",
           "traffic": "500+",
-          "context": "전북교육청, 현장 실천 중심 교육영상 콘텐츠 개발 지원"
+          "context": "Bristol City 2-4 Swansea City: Freyr Alexandersson makes dream start as Swans beat Robins"
         },
         {
-          "title": "이삭토스트",
+          "title": "sbs",
           "traffic": "200+",
-          "context": "1천만 뷰 돌파한 ’토스트 달인’ 영상에…본사 ’일당백 상’ 포상"
+          "context": "Rain-Slicked Traffic Accidents in Daegu Leave Four Injured"
         },
         {
-          "title": "오경미",
-          "traffic": "5000+",
-          "context": "오경미 대법관 기조강연문에 나온 시 \"아, 입이 없는 것들...\""
+          "title": "chelsea đấu với liverpool",
+          "traffic": "200+",
+          "context": "Chelsea 1-0 Liverpool: Thẻ đỏ cho Barcola"
         },
         {
-          "title": "이찬원",
+          "title": "1박3식찜질방",
+          "traffic": "200+",
+          "context": "양평 '1박 3식 찜질방', 솥뚜껑 닭볶음탕에 무한리필 바비큐까지"
+        },
+        {
+          "title": "굿파트너2",
+          "traffic": "1000+",
+          "context": "굿파트너2 : 장나라×표지훈, 날카로운 통찰력으로 아이의 거짓말 속에 숨겨진 진실 찾아내며 바꾼 흐름!"
+        },
+        {
+          "title": "공공기관",
+          "traffic": "200+",
+          "context": "[데스크 진단] 공공기관 2차 이전 발표 또 미뤄져…기다림은 언제까지?"
+        },
+        {
+          "title": "chelsea vs liverpool",
           "traffic": "2000+",
-          "context": "‘전지적 참견 시점’ 이찬원, 부모님께 선물한 새 보금자리…대구 본가서 빛난 효심"
+          "context": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-04T20:01:38.161Z",
+      "fetched": "2026-12-05T14:51:26.456Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -88,67 +88,67 @@
           "artist": "코르티스"
         },
         {
-          "title": "백화요란 (Inside Out)",
-          "artist": "리센느"
-        },
-        {
           "title": "KISS N TELL",
           "artist": "aespa"
+        },
+        {
+          "title": "백화요란 (Inside Out)",
+          "artist": "리센느"
         },
         {
           "title": "RUDE!",
           "artist": "Hearts2Hearts"
         },
         {
-          "title": "Angel Bite",
-          "artist": "투모로우바이투게더"
+          "title": "Love is Blind (feat. Jung Kook)",
+          "artist": "코드 쿤스트"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-05T05:03:08.306Z",
+      "fetched": "2026-12-05T14:51:26.456Z",
       "items": [
         {
-          "title": "문화방송",
-          "views": 14209
+          "title": "한준호 (정치인)",
+          "views": 16868
         },
         {
-          "title": "한준호 (정치인)",
-          "views": 11445
+          "title": "문화방송",
+          "views": 13632
         },
         {
           "title": "한국방송공사",
-          "views": 9759
-        },
-        {
-          "title": "최요삼",
-          "views": 8196
-        },
-        {
-          "title": "이해욱 (1968년)",
-          "views": 5033
+          "views": 9928
         },
         {
           "title": "한국교육방송공사",
-          "views": 4822
+          "views": 4654
         },
         {
-          "title": "김현이 (스턴트 배우)",
-          "views": 4254
+          "title": "박정수 (배우)",
+          "views": 2950
         },
         {
-          "title": "구자욱",
-          "views": 3228
+          "title": "이해욱 (1968년)",
+          "views": 2692
         },
         {
-          "title": "올리버 크롬웰의 머리",
-          "views": 3138
+          "title": "젠슨 황",
+          "views": 2199
         },
         {
           "title": "박진영 (1994년)",
-          "views": 2956
+          "views": 2169
+        },
+        {
+          "title": "주헌",
+          "views": 2075
+        },
+        {
+          "title": "장나라",
+          "views": 1674
         }
       ]
     }
