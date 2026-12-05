@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-05T14:51:26.456Z",
+  "updated": "2026-12-05T23:34:58.375Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-05T14:51:26.456Z",
+      "fetched": "2026-12-05T23:34:58.375Z",
       "items": [
         {
-          "title": "엄지원",
-          "traffic": "100+",
-          "context": "“구자욱 선수와 밥도 먹었다”…엄지원, 삼성 12년 만의 우승 뒤풀이 참석 인증 (아는형님)"
-        },
-        {
-          "title": "뉴욕",
-          "traffic": "200+",
-          "context": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져"
-        },
-        {
-          "title": "지예은",
-          "traffic": "200+",
-          "context": "지예은, 바타와 결혼 앞두고 좋은 소식 전했다… ‘올해의 인기스타상’ 수상[Oh!쎈 이슈]"
-        },
-        {
-          "title": "브리스틀 시티 대 스완지 시티",
+          "title": "天气",
           "traffic": "500+",
-          "context": "Bristol City 2-4 Swansea City: Freyr Alexandersson makes dream start as Swans beat Robins"
+          "context": "“这下要被困住了吗？”……雨和强风袭击济州岛，预计今天航班运行受阻"
         },
         {
-          "title": "sbs",
+          "title": "날씨",
+          "traffic": "100000+",
+          "context": "겨울비 쏟아진 주말…서울 12월 일강수량 역대 3위"
+        },
+        {
+          "title": "강남구",
+          "traffic": "500+",
+          "context": "“2022년과는 다르다”…강남 집값 빠져도 대세 하락 아닌 이유"
+        },
+        {
+          "title": "버크셔 해서웨이",
           "traffic": "200+",
-          "context": "Rain-Slicked Traffic Accidents in Daegu Leave Four Injured"
+          "context": "[잇슈 컬처] ‘투자 귀재’ 워런 버핏 도서 판매량 급증"
         },
         {
-          "title": "chelsea đấu với liverpool",
+          "title": "비트",
           "traffic": "200+",
-          "context": "Chelsea 1-0 Liverpool: Thẻ đỏ cho Barcola"
+          "context": "비트코인이 급락한 이유, AI가 암호 뚫을 수도 있어서라고?"
         },
         {
-          "title": "1박3식찜질방",
-          "traffic": "200+",
-          "context": "양평 '1박 3식 찜질방', 솥뚜껑 닭볶음탕에 무한리필 바비큐까지"
+          "title": "bwf 월드투어 파이널",
+          "traffic": "500+",
+          "context": "배드민턴 월드투어 파이널스 2026: 안세영, B조에서 왕즈이, 미야자키, 인타논 상대 - 경기 일정 및 조별 리그 대진"
         },
         {
-          "title": "굿파트너2",
+          "title": "옥주현",
           "traffic": "1000+",
-          "context": "굿파트너2 : 장나라×표지훈, 날카로운 통찰력으로 아이의 거짓말 속에 숨겨진 진실 찾아내며 바꾼 흐름!"
+          "context": "송승환·유준상, '제자 성폭행' 남경주 탄원 철회서 제출"
         },
         {
-          "title": "공공기관",
-          "traffic": "200+",
-          "context": "[데스크 진단] 공공기관 2차 이전 발표 또 미뤄져…기다림은 언제까지?"
+          "title": "부산날씨",
+          "traffic": "100+",
+          "context": "경남에 최고 96㎜ 비…나무 쓰러지고 낙뢰로 507가구 한때 정전"
         },
         {
-          "title": "chelsea vs liverpool",
-          "traffic": "2000+",
-          "context": "Chelsea 3-0 Liverpool: Moses Caicedo sets up victory as Bradley Barcola sent off"
+          "title": "적금",
+          "traffic": "500+",
+          "context": "청년미래적금 2차 모집 41만 명 가입‥내년 1분기 3차 모집"
+        },
+        {
+          "title": "예방 접종",
+          "traffic": "1000+",
+          "context": "어르신에겐 고면역 백신…내년 국가예방접종 뭐가 달라지나"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-05T14:51:26.456Z",
+      "fetched": "2026-12-05T23:34:58.375Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -96,19 +96,19 @@
           "artist": "리센느"
         },
         {
-          "title": "RUDE!",
-          "artist": "Hearts2Hearts"
-        },
-        {
           "title": "Love is Blind (feat. Jung Kook)",
           "artist": "코드 쿤스트"
+        },
+        {
+          "title": "RUDE!",
+          "artist": "Hearts2Hearts"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-05T14:51:26.456Z",
+      "fetched": "2026-12-05T23:34:58.375Z",
       "items": [
         {
           "title": "한준호 (정치인)",
