@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-06T04:43:47.650Z",
+  "updated": "2026-12-06T14:50:22.297Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-06T04:43:47.650Z",
+      "fetched": "2026-12-06T14:50:22.297Z",
       "items": [
         {
-          "title": "이수현",
-          "traffic": "200+",
-          "context": "'놀면 뭐하니?' 존박에 듀엣 까인 권정열, \"어떻게든 이길 것\"…시청률 하락 5.1% [종합]"
-        },
-        {
-          "title": "nepal vs uganda",
+          "title": "샬케 대 도르트문트",
           "traffic": "500+",
-          "context": "ICC Cricket World Cup Qualifier Play-off 2026: Day 1 wrap"
+          "context": "오늘 해외축구 중계 일정 (2026년 12월 6일) – 어디서 보나요 · 실시간 중계 채널 | All Football"
         },
         {
-          "title": "일본",
+          "title": "박은영",
+          "traffic": "100+",
+          "context": "박은영, '아들맘' 된다…\"태명은 수사자\" 깜짝 임신 발표"
+        },
+        {
+          "title": "동행복권",
+          "traffic": "1000+",
+          "context": "제1253회 로또 1등 16명…당첨금 각 16억8143만원"
+        },
+        {
+          "title": "f1",
           "traffic": "500+",
-          "context": "미 국방, 한국과 비교하며 일본 압박…\"방위에 더 많이 지출해야\""
+          "context": "Formula 1 to race in Abu Dhabi through 2040"
         },
         {
-          "title": "icc cwc qualifiers playoff",
-          "traffic": "200+",
-          "context": "Jersey suffer eight-wicket UAE loss in opening World Cup qualifier"
-        },
-        {
-          "title": "천천히 강렬하게",
-          "traffic": "100+",
-          "context": "송혜교·공유의 만남…노희경이 만든 시대극"
-        },
-        {
-          "title": "얼음나라 화천 산천어 축제",
-          "traffic": "100+",
-          "context": "[기획연재④] 얼음판 위에서 세계가 만난다…화천산천어축제, 산골마을의 기적을 세계로"
-        },
-        {
-          "title": "휴직",
-          "traffic": "5000+",
-          "context": "\"4개월 일찍 왔어요\" 육아휴직자 복귀에…발칵 뒤집힌 사연 [곽용희의 인사노무노트]"
-        },
-        {
-          "title": "이석희",
-          "traffic": "100+",
-          "context": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료"
-        },
-        {
-          "title": "기말고사",
-          "traffic": "500+",
-          "context": "부정행위 인증 글 올린 ‘내신냥이’ 결국···경찰 수사 나섰다"
-        },
-        {
-          "title": "세종역",
+          "title": "뉴캐슬 대 선덜랜드",
           "traffic": "2000+",
-          "context": "[설명] '제5차 국가철도망 구축계획('26~'35)(안)'에는 주요 병목구간 개선, 5극3특 국토균형발전을 위해 필요한 사업을 반영했습니다."
+          "context": "뉴캐슬 대 선덜랜드: 예상 스코어, 선발 라인업 및 생중계 링크."
+        },
+        {
+          "title": "하투하 유하",
+          "traffic": "1000+",
+          "context": "하투하 유하·SM 연습생 제이제이 열애설…‘인생네컷’ 확산에 AI 합성 의혹도"
+        },
+        {
+          "title": "경기도지사",
+          "traffic": "100+",
+          "context": "추미애 경기지사 아들 결혼…정청래·조국 등 참석"
+        },
+        {
+          "title": "김종민",
+          "traffic": "100+",
+          "context": "미운 우리 새끼 522회 다시보기 : ‘합동’ 2세 탄생 축하 파티?!"
+        },
+        {
+          "title": "서울경제",
+          "traffic": "500+",
+          "context": "‘공격적 구조조정 전문가’ 김용범 메리츠 부회장, 특정 인맥으로 자본시장 개혁 추진 논란"
+        },
+        {
+          "title": "베식타시 대 삼순스포르",
+          "traffic": "2000+",
+          "context": "Lazio vs. AS Roma (Dec 13, 2026) Odds and Spread"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-06T04:43:47.650Z",
+      "fetched": "2026-12-06T14:50:22.297Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -92,12 +92,12 @@
           "artist": "aespa"
         },
         {
-          "title": "백화요란 (Inside Out)",
-          "artist": "리센느"
-        },
-        {
           "title": "Love is Blind (feat. Jung Kook)",
           "artist": "코드 쿤스트"
+        },
+        {
+          "title": "백화요란 (Inside Out)",
+          "artist": "리센느"
         },
         {
           "title": "RUDE!",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-06T04:43:47.650Z",
+      "fetched": "2026-12-06T14:50:22.297Z",
       "items": [
         {
-          "title": "한준호 (정치인)",
-          "views": 16868
+          "title": "문화방송",
+          "views": 10631
         },
         {
-          "title": "문화방송",
-          "views": 13632
+          "title": "한준호 (정치인)",
+          "views": 10552
         },
         {
           "title": "한국방송공사",
-          "views": 9928
+          "views": 9702
         },
         {
           "title": "한국교육방송공사",
-          "views": 4654
+          "views": 6628
         },
         {
-          "title": "박정수 (배우)",
-          "views": 2950
-        },
-        {
-          "title": "이해욱 (1968년)",
-          "views": 2692
-        },
-        {
-          "title": "젠슨 황",
-          "views": 2199
-        },
-        {
-          "title": "박진영 (1994년)",
-          "views": 2169
-        },
-        {
-          "title": "주헌",
-          "views": 2075
+          "title": "마이진 (트로트 가수)",
+          "views": 4051
         },
         {
           "title": "장나라",
-          "views": 1674
+          "views": 3423
+        },
+        {
+          "title": "설인귀",
+          "views": 3380
+        },
+        {
+          "title": "연개소문",
+          "views": 3292
+        },
+        {
+          "title": "박진영 (1994년)",
+          "views": 2912
+        },
+        {
+          "title": "박정수 (배우)",
+          "views": 2837
         }
       ]
     }
