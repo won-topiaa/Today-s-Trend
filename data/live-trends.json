@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-08T17:23:55.574Z",
+  "updated": "2026-12-09T03:00:03.227Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-08T17:23:55.574Z",
+      "fetched": "2026-12-09T03:00:03.227Z",
       "items": [
         {
-          "title": "닥터둠",
-          "traffic": "100+",
-          "context": "한국 팬들 앞에 선 토르와 캡틴...'어벤져스 둠스데이' 예매부터 터졌다 [자막뉴스]"
-        },
-        {
-          "title": "알가라파 대 알나스르",
+          "title": "황보라",
           "traffic": "500+",
-          "context": "Video: Ronaldo misses bizarre chance with the goal empty in Al-Nassr's clash with Al-Gharafa"
+          "context": "‘김용건 며느리’ 황보라, 대가족 여행에 인덕션까지 등장…“식당 갈 필요 있나”"
         },
         {
-          "title": "교통",
-          "traffic": "200+",
-          "context": "\"매일 길에서 1시간 넘게 버렸는데…\" 수도권 직장인 '들썩'"
-        },
-        {
-          "title": "장현성",
-          "traffic": "200+",
-          "context": "'송중기 닮은꼴' 장현성 두 아들, 명문대 재학·폭풍성장 근황 공개 \"사위 삼고파\""
-        },
-        {
-          "title": "기내식",
-          "traffic": "200+",
-          "context": "“기내식 안먹은 승객 몰래 적어라”…착륙하자 150명이 덮쳤다"
-        },
-        {
-          "title": "공무원시험",
+          "title": "서울시교육청",
           "traffic": "100+",
-          "context": "서울시 7급 시험 고득점자 16배 증가…“AI 부정행위 전수점검 필요”"
+          "context": "정근식, 직업계고 실습 현장 방문…'안전조치 지원단'도 운영"
         },
         {
-          "title": "김용빈",
+          "title": "합병증",
+          "traffic": "500+",
+          "context": "고령 환자, 허리뼈 유합술 후 합병증 위험 2.5배"
+        },
+        {
+          "title": "모덱 서스",
           "traffic": "5000+",
-          "context": "\"AI엔 없는 무대 위 절실함… 올♥의 감동 돌려드릴게요\""
+          "context": "삼성전자, 데이터센터 냉각업체 모덱서스 19조원 인수…\"성장 위해 필요\""
         },
         {
-          "title": "핫픽스",
-          "traffic": "200+",
-          "context": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another"
+          "title": "번역가",
+          "traffic": "500+",
+          "context": "[단독] AI 클릭 몇번에 ‘딸깍 번역’, 김○○ 가짜 번역가…저자도 몰랐다"
         },
         {
-          "title": "로키",
-          "traffic": "200+",
-          "context": "5 Versions of Loki That Prove He Is Even a Bigger Master of Reinvention Than He Was in the MCU"
-        },
-        {
-          "title": "김민재",
+          "title": "통일신라",
           "traffic": "2000+",
-          "context": "김민재와 작별→또 韓 국가대표와 한솥밥?...'日 국대' 이토 뮌헨 탈출 가능성 급부상, 분데스리가에 '일본인 5명+한국인 1명' 조합 탄생하나"
+          "context": "태안서 엎드린채 발견된 30대男 유골…‘통일신라 혹은 고려 사람 추정’"
+        },
+        {
+          "title": "싼타페",
+          "traffic": "200+",
+          "context": "현대차, 더 뉴 싼타페 디자인 최초 공개 | 뉴스 | 현대자동차그룹"
+        },
+        {
+          "title": "h-1b 비자",
+          "traffic": "100+",
+          "context": "취업비자·영주권 신청 샅샅이 뒤진다"
+        },
+        {
+          "title": "교수",
+          "traffic": "500+",
+          "context": "생명연 연구자 14명, '세계 상위 2% 과학자' 선정...기관 연구 경쟁력 입증"
+        },
+        {
+          "title": "국시원",
+          "traffic": "1000+",
+          "context": "보건의료인국가시험원, 시험 현장 점검…전파탐지기 등 운영"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-08T17:23:55.574Z",
+      "fetched": "2026-12-09T03:00:03.227Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -84,12 +84,12 @@
           "artist": "머무르"
         },
         {
-          "title": "With",
-          "artist": "리센느"
-        },
-        {
           "title": "KISS N TELL",
           "artist": "aespa"
+        },
+        {
+          "title": "With",
+          "artist": "리센느"
         },
         {
           "title": "REDRED",
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-08T17:23:55.574Z",
+      "fetched": "2026-12-09T03:00:03.227Z",
       "items": [
         {
           "title": "한준호 (정치인)",
