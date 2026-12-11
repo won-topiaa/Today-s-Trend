@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-10T11:56:33.058Z",
+  "updated": "2026-12-11T05:04:06.535Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-10T11:56:33.058Z",
+      "fetched": "2026-12-11T05:04:06.535Z",
       "items": [
         {
-          "title": "류현진",
-          "traffic": "100+",
-          "context": "이서진 지각 사태…류현진 “프로 세계에선 상상 불가” (비서진)"
-        },
-        {
-          "title": "김미애",
+          "title": "묵인희",
           "traffic": "2000+",
-          "context": "국힘 여성의원들 줄부상…“국회의장 경호관이 물리력 행사”"
+          "context": "'고물로 연매출 1억' 28세 고물상 대표 \"오픈런 비결은…\""
         },
         {
-          "title": "디에이치 반포124",
-          "traffic": "500+",
-          "context": "반포124 분양가 3.3㎡당 9,768만 원, 84㎡ 약 33.4억 (이 와중에 래미안원베일리 84㎡ 66.90억 — 서초는 17주 연속 하락"
-        },
-        {
-          "title": "a24",
+          "title": "신분증",
           "traffic": "200+",
-          "context": "Josh Safdie on Producing Slate, Including Kyle Edward Ball’s ‘The Land of Nod’: ‘This Is Like No Horror Film Ever Made’"
+          "context": "“술 마시러 왔는데요”…감자탕집 직원, 신분증 요구하자 여성이 한 행동"
         },
         {
-          "title": "국민연금",
-          "traffic": "100+",
-          "context": "“내년에 국민연금 또 오른다”…보험료 폭탄 피하려면? [잇슈 머니]"
-        },
-        {
-          "title": "트로트",
-          "traffic": "200+",
-          "context": "'제2대 트로트 4대천왕' 톱 8 확정…오늘 오후 3시 결정전 시작"
-        },
-        {
-          "title": "군대",
-          "traffic": "100+",
-          "context": "아겜서 “군대 안갑니다” 웃던 이기혁, 반려된 병역특례 서류 재제출"
-        },
-        {
-          "title": "cpi 발표",
-          "traffic": "100+",
-          "context": "CPI 예상치 상회 가능성 낮다??"
-        },
-        {
-          "title": "대구 한국가스공사 대 원주 db",
+          "title": "김다현",
           "traffic": "1000+",
+          "context": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정"
+        },
+        {
+          "title": "cve-2026-105519",
+          "traffic": "200+",
+          "context": "Microsoft issues emergency fix for critical flaw under active attack"
+        },
+        {
+          "title": "메이플스토리",
+          "traffic": "200+",
+          "context": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법"
+        },
+        {
+          "title": "심진화",
+          "traffic": "100+",
+          "context": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)"
+        },
+        {
+          "title": "일본 u-17 축구 국가대표팀",
+          "traffic": "100+",
           "context": null
         },
         {
-          "title": "박진영 배우",
-          "traffic": "200+",
-          "context": "배우 박진영, 독립유공자 후손 위해 5100만원 기부"
+          "title": "치매",
+          "traffic": "2000+",
+          "context": "“이 증상 있으면 이미 치매”…뇌 찌꺼기 싹 없애는 방법"
+        },
+        {
+          "title": "위쳐4",
+          "traffic": "100+",
+          "context": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release"
+        },
+        {
+          "title": "금융감독원",
+          "traffic": "100+",
+          "context": "“금융사기 피해 막는다”…장원재 메리츠증권 대표, ‘사람 살리는 금융’ 캠페인 동참"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-10T11:56:33.058Z",
+      "fetched": "2026-12-11T05:04:06.535Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -84,12 +84,12 @@
           "artist": "머무르"
         },
         {
-          "title": "With",
-          "artist": "리센느"
-        },
-        {
           "title": "KISS N TELL",
           "artist": "aespa"
+        },
+        {
+          "title": "With",
+          "artist": "리센느"
         },
         {
           "title": "REDRED",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-10T11:56:33.058Z",
+      "fetched": "2026-12-11T05:04:06.535Z",
       "items": [
         {
-          "title": "한준호 (정치인)",
-          "views": 20449
+          "title": "문화방송",
+          "views": 13839
         },
         {
-          "title": "문화방송",
-          "views": 14648
+          "title": "한준호 (정치인)",
+          "views": 11537
         },
         {
           "title": "한국방송공사",
-          "views": 11152
-        },
-        {
-          "title": "조진웅",
-          "views": 6612
-        },
-        {
-          "title": "한국교육방송공사",
-          "views": 5935
-        },
-        {
-          "title": "정윤희",
-          "views": 4445
-        },
-        {
-          "title": "말레이시아 항공 370편 실종 사건",
-          "views": 3112
+          "views": 10323
         },
         {
           "title": "조창조",
-          "views": 2434
-        },
-        {
-          "title": "오대양 집단 자살 사건",
-          "views": 2394
+          "views": 8206
         },
         {
           "title": "박진영 (1994년)",
-          "views": 1902
+          "views": 5859
+        },
+        {
+          "title": "한국교육방송공사",
+          "views": 4879
+        },
+        {
+          "title": "조진웅",
+          "views": 3870
+        },
+        {
+          "title": "조희대",
+          "views": 3544
+        },
+        {
+          "title": "말레이시아 항공 370편 실종 사건",
+          "views": 2366
+        },
+        {
+          "title": "묵인희",
+          "views": 2133
         }
       ]
     }
