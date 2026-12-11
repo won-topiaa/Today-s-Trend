@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-11T05:04:06.535Z",
+  "updated": "2026-12-11T22:36:26.504Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-11T05:04:06.535Z",
+      "fetched": "2026-12-11T22:36:26.504Z",
       "items": [
         {
-          "title": "묵인희",
-          "traffic": "2000+",
-          "context": "'고물로 연매출 1억' 28세 고물상 대표 \"오픈런 비결은…\""
+          "title": "배당",
+          "traffic": "5000+",
+          "context": "대주주 12만원 받을 때 일반주주는 91만원… 소액주주 우대하는 차등배당 기업들"
         },
         {
-          "title": "신분증",
-          "traffic": "200+",
-          "context": "“술 마시러 왔는데요”…감자탕집 직원, 신분증 요구하자 여성이 한 행동"
-        },
-        {
-          "title": "김다현",
+          "title": "황희찬",
           "traffic": "1000+",
-          "context": "중학교 안 가고 홈스쿨링하더니…'고3' 김다현이 내린 깜짝 결정"
+          "context": "[분데스·리뷰] ‘쾅!’ 황희찬 ‘무려 281일’ 걸렸다···득점포 가동→쐐기골 작렬 샬케 04, 함부르크에 3..."
         },
         {
-          "title": "cve-2026-105519",
+          "title": "휘발유",
           "traffic": "200+",
-          "context": "Microsoft issues emergency fix for critical flaw under active attack"
+          "context": "석유 최고가격 리터당 60원 인하…휘발유 1724원·경유 1713원"
         },
         {
-          "title": "메이플스토리",
+          "title": "겨울",
+          "traffic": "500+",
+          "context": "쑥떡에 흑임자까지…이색 붕어빵 인기"
+        },
+        {
+          "title": "lpba 당구",
           "traffic": "200+",
-          "context": "메이플 셀렉션 쇼케이스 일정, 생중계 투표 채널·VIP 사우나 6개 수령법"
+          "context": "“이게 얼마만인가?” 김진아, 이미래 물리치고 LPBA 데뷔 4년6개월 만에 첫 결승行…박정현과 우승 격돌[하림LPBA]"
         },
         {
-          "title": "심진화",
+          "title": "칸",
           "traffic": "100+",
-          "context": "심진화 “생파에 1명 참석”, 인간관계 상처에 눈물 (라스)"
+          "context": "‘2026 SLL 윈터’, 12일 개막… ‘칸’·‘너구리’·‘리헨즈’·‘쇼메이커’ 출격"
         },
         {
-          "title": "일본 u-17 축구 국가대표팀",
+          "title": "강성태",
+          "traffic": "1000+",
+          "context": "\"수능 만점 받고도 대학 떨어져\"…서울대 정시 개편에 분노한 강성태"
+        },
+        {
+          "title": "한국경제신문",
+          "traffic": "200+",
+          "context": "[인사] 한국경제신문"
+        },
+        {
+          "title": "홍현희",
           "traffic": "100+",
-          "context": null
+          "context": "‘49kg’ 홍현희, 이 정도로 달라졌다고? 물오른 미모 [DA★]"
         },
         {
-          "title": "치매",
-          "traffic": "2000+",
-          "context": "“이 증상 있으면 이미 치매”…뇌 찌꺼기 싹 없애는 방법"
-        },
-        {
-          "title": "위쳐4",
-          "traffic": "100+",
-          "context": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release"
-        },
-        {
-          "title": "금융감독원",
-          "traffic": "100+",
-          "context": "“금융사기 피해 막는다”…장원재 메리츠증권 대표, ‘사람 살리는 금융’ 캠페인 동참"
+          "title": "청계천",
+          "traffic": "200+",
+          "context": "이번 주말은 여기다! 서울에서 즐기는 빛·야경·예술"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-11T05:04:06.535Z",
+      "fetched": "2026-12-11T22:36:26.504Z",
       "items": [
         {
           "title": "체포하겠어",
@@ -70,6 +70,10 @@
         {
           "title": "Love is Blind",
           "artist": "코드 쿤스트 & 정국"
+        },
+        {
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "artist": "식케이 & 릴 모쉬핏"
         },
         {
           "title": "NEON",
@@ -98,57 +102,53 @@
         {
           "title": "백화요란 (Inside Out)",
           "artist": "리센느"
-        },
-        {
-          "title": "RUDE!",
-          "artist": "Hearts2Hearts"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-11T05:04:06.535Z",
+      "fetched": "2026-12-11T22:36:26.504Z",
       "items": [
         {
-          "title": "문화방송",
-          "views": 13839
-        },
-        {
           "title": "한준호 (정치인)",
-          "views": 11537
+          "views": 29355
         },
         {
-          "title": "한국방송공사",
-          "views": 10323
-        },
-        {
-          "title": "조창조",
-          "views": 8206
-        },
-        {
-          "title": "박진영 (1994년)",
-          "views": 5859
-        },
-        {
-          "title": "한국교육방송공사",
-          "views": 4879
-        },
-        {
-          "title": "조진웅",
-          "views": 3870
+          "title": "문화방송",
+          "views": 16583
         },
         {
           "title": "조희대",
-          "views": 3544
+          "views": 13838
         },
         {
-          "title": "말레이시아 항공 370편 실종 사건",
-          "views": 2366
+          "title": "한국방송공사",
+          "views": 11063
         },
         {
-          "title": "묵인희",
-          "views": 2133
+          "title": "홍창기",
+          "views": 6868
+        },
+        {
+          "title": "조창조",
+          "views": 4604
+        },
+        {
+          "title": "박진영 (1994년)",
+          "views": 3878
+        },
+        {
+          "title": "한국교육방송공사",
+          "views": 3840
+        },
+        {
+          "title": "에펨코리아",
+          "views": 3557
+        },
+        {
+          "title": "이종임",
+          "views": 3319
         }
       ]
     }
