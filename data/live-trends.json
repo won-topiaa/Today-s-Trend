@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-14T02:50:46.510Z",
+  "updated": "2026-12-14T23:48:34.619Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-14T02:50:46.510Z",
+      "fetched": "2026-12-14T23:48:34.619Z",
       "items": [
         {
-          "title": "스페인 u 17 축구 국가 대표팀",
-          "traffic": "2000+",
-          "context": "U-17 월드컵 우승 환호하는 이탈리아 선수들"
-        },
-        {
-          "title": "12월 14일",
-          "traffic": "500+",
-          "context": "[오늘의 운세] 2026년 12월 14일 띠별 운세"
-        },
-        {
-          "title": "범죄도시5",
+          "title": "표절",
           "traffic": "200+",
-          "context": "마동석 돌아온다, ‘범죄도시5’ 2027년 개봉 확정"
+          "context": "'하얀겨울' 이민규, 표절논란에 활동중단까지..알고보니 '피해자' 였다 ('물어보살')"
         },
         {
-          "title": "drive",
+          "title": "법원행정처",
           "traffic": "100+",
-          "context": "Bills-Packers betting preview: Tips, analysis and our top prop plays"
+          "context": "[속보] 특검, 前중앙선관위 사무총장 금품수수 정황 포착…자택 압수수색"
         },
         {
-          "title": "리그 오브 레전드",
-          "traffic": "1000+",
-          "context": "MKOI 카르지 \"내가 없는 팀에서 린서스가 LEC 우승을 차지하는 일은 절대 없도록 만들겠다\""
-        },
-        {
-          "title": "한국고속철도",
+          "title": "대한항공",
           "traffic": "500+",
-          "context": null
+          "context": "대한항공·아시아나 16일 공식 통합…무엇이 달라지나"
         },
         {
-          "title": "신호등",
+          "title": "강사",
+          "traffic": "2000+",
+          "context": "50만 뷰 터진 ‘인형 미모’ 영어 강사, 성형 의혹에 직접 입 열었다"
+        },
+        {
+          "title": "대동",
           "traffic": "200+",
-          "context": "차 훔친 것도 모자라 순찰자 2대 들이받고 30㎞ 도주한 중고생들"
+          "context": "국내 최대 농기계 업체 대동, 경영권 매각 추진"
         },
         {
-          "title": "해군사관학교",
+          "title": "필라델피아 반도체 지수",
           "traffic": "500+",
-          "context": "해군사관학교-대구가톨릭대 업무협약 체결"
+          "context": "엔비디아 19개월 만 최저가, 은행주도 털썩...S&P 7000선 붕괴[뉴욕마감]"
         },
         {
-          "title": "상속세",
+          "title": "s&p 500",
           "traffic": "500+",
-          "context": "한국이 ‘세금지옥’ 유럽 이겼다…재산세·상속세 비중 OECD 1위"
+          "context": "Dow drops nearly 500 points as tech and bank stocks flounder"
         },
         {
-          "title": "샌안토니오 대 la 클리퍼스",
-          "traffic": "1000+",
-          "context": "How to Watch Clippers vs. Spurs for Free: TV Channels, Live Stream Options"
+          "title": "서은수",
+          "traffic": "2000+",
+          "context": "서은수, 김우빈과 제대로 맞붙었다…'기프트'"
+        },
+        {
+          "title": "사랑이 온다",
+          "traffic": "500+",
+          "context": "‘사랑이 온다’ 안희연, 아들 뺏긴 이유 ‘건물’이었나… “내 남편에 꼬리치지마” 협박까지"
+        },
+        {
+          "title": "수비수",
+          "traffic": "200+",
+          "context": "K리그1 승격한 수원FC, 측면 수비수 서재민과 재계약"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-14T02:50:46.510Z",
+      "fetched": "2026-12-14T23:48:34.619Z",
       "items": [
         {
           "title": "Love Options",
           "artist": "베스티"
         },
         {
-          "title": "체포하겠어",
-          "artist": "아일릿"
-        },
-        {
           "title": "Love is Blind",
           "artist": "코드 쿤스트 & 정국"
+        },
+        {
+          "title": "체포하겠어",
+          "artist": "아일릿"
         },
         {
           "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
@@ -88,12 +88,12 @@
           "artist": "aespa"
         },
         {
-          "title": "꿈꾸던 어른이 되었나요?",
-          "artist": "머무르"
-        },
-        {
           "title": "With",
           "artist": "리센느"
+        },
+        {
+          "title": "꿈꾸던 어른이 되었나요?",
+          "artist": "머무르"
         },
         {
           "title": "REDRED",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-14T02:50:46.510Z",
+      "fetched": "2026-12-14T23:48:34.619Z",
       "items": [
         {
-          "title": "에펨코리아",
-          "views": 30209
-        },
-        {
           "title": "문화방송",
-          "views": 12609
+          "views": 17193
         },
         {
           "title": "한국방송공사",
-          "views": 12549
+          "views": 12767
         },
         {
-          "title": "한준호 (정치인)",
-          "views": 7345
+          "title": "차정원",
+          "views": 9587
+        },
+        {
+          "title": "에펨코리아",
+          "views": 7370
         },
         {
           "title": "한국교육방송공사",
-          "views": 4563
+          "views": 5523
         },
         {
-          "title": "조희대",
-          "views": 4195
+          "title": "한준호 (정치인)",
+          "views": 5489
         },
         {
-          "title": "안귀령",
-          "views": 3408
+          "title": "문무왕",
+          "views": 4251
+        },
+        {
+          "title": "비담",
+          "views": 4120
         },
         {
           "title": "박진영 (1994년)",
-          "views": 3098
+          "views": 3409
         },
         {
-          "title": "엄지원",
-          "views": 3021
-        },
-        {
-          "title": "류현진",
-          "views": 2952
+          "title": "진덕여왕",
+          "views": 3370
         }
       ]
     }
