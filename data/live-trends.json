@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-16T08:13:49.931Z",
+  "updated": "2026-12-16T20:32:10.932Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-16T08:13:49.931Z",
+      "fetched": "2026-12-16T20:32:10.932Z",
       "items": [
         {
-          "title": "한국은행",
-          "traffic": "100+",
-          "context": "[속보]신현송 “한은은 행정기관 아니다” 지방이전설에 반기"
-        },
-        {
-          "title": "강예원",
-          "traffic": "100+",
-          "context": "‘눈성형 7차례’ 강예원 “1일1식” 군살 제로 일상 복귀 [DA★]"
-        },
-        {
-          "title": "창원시",
+          "title": "리버풀 대 본머스",
           "traffic": "1000+",
-          "context": "안양시 지역사회보장협의체, 우수 복지 사례 공유"
+          "context": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가"
         },
         {
-          "title": "마비노기 모바일",
+          "title": "psg",
+          "traffic": "100+",
+          "context": "PSG : Vitinha sacré meilleur joueur de la Coupe Intercontinentale"
+        },
+        {
+          "title": "sk스퀘어",
+          "traffic": "100+",
+          "context": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]"
+        },
+        {
+          "title": "psg vs mamelodi sundowns",
+          "traffic": "500+",
+          "context": "Paris St-Germain 2-0 Mamelodi Sundowns: European champions win Intercontinental Cup"
+        },
+        {
+          "title": "알파이하 대 알나스르",
+          "traffic": "1000+",
+          "context": "Video: Ronaldo scolds Al-Nassr players before Al-Shabab clash!"
+        },
+        {
+          "title": "에어부산",
+          "traffic": "100+",
+          "context": "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단"
+        },
+        {
+          "title": "psg 대 마멜로디 선다운즈",
+          "traffic": "5000+",
+          "context": "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌"
+        },
+        {
+          "title": "근로장려금",
           "traffic": "200+",
-          "context": "'마비노기 모바일' 시즌3, 17일 '용의 피'로 개막...8종 콘텐츠 순차 공개"
+          "context": "근로·자녀장려금 17일 지급... 금액 조회 방법은?"
         },
         {
-          "title": "임웅순",
-          "traffic": "500+",
-          "context": "이 대통령, 임웅순·강금실·홍익표 인사청문보고서 송부 요청"
+          "title": "양현종",
+          "traffic": "100+",
+          "context": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화"
         },
         {
-          "title": "비음산",
-          "traffic": "500+",
-          "context": "국가간선도로망 690km 확대…고속도로 신규 사업비 95% 지방권에"
-        },
-        {
-          "title": "임영웅 아임 히어로 더 스타디움",
+          "title": "대학",
           "traffic": "1000+",
-          "context": "‘임영웅ㅣ아임 히어로 더 스타디움 2’ 16일(수) 14만명 돌파…매출 37억원"
-        },
-        {
-          "title": "산타랠리",
-          "traffic": "2000+",
-          "context": "'외국인 탓인 줄 알았는데'…100조 넘게 산 개미들 무슨 일이 [분석+]"
-        },
-        {
-          "title": "금",
-          "traffic": "10000+",
-          "context": "“금 한 돈에 58만 원”…내년 금리 인상 전 ‘줍줍’ 기회? [잇슈 머니]"
-        },
-        {
-          "title": "직원",
-          "traffic": "500+",
-          "context": "퇴직연금 고수 찾아라…신한은행 '연금벨'"
+          "context": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-16T08:13:49.931Z",
+      "fetched": "2026-12-16T20:32:10.932Z",
       "items": [
         {
           "title": "Love Options",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-16T08:13:49.931Z",
+      "fetched": "2026-12-16T20:32:10.932Z",
       "items": [
         {
           "title": "문화방송",
-          "views": 15821
+          "views": 15185
         },
         {
           "title": "한국방송공사",
-          "views": 11520
-        },
-        {
-          "title": "차정원",
-          "views": 8783
+          "views": 10904
         },
         {
           "title": "한준호 (정치인)",
-          "views": 8130
-        },
-        {
-          "title": "한국교육방송공사",
-          "views": 4661
-        },
-        {
-          "title": "조희대",
-          "views": 4640
-        },
-        {
-          "title": "강유정 (1975년)",
-          "views": 3077
+          "views": 8645
         },
         {
           "title": "에펨코리아",
-          "views": 2694
+          "views": 7816
         },
         {
-          "title": "범죄도시5",
-          "views": 2424
+          "title": "차정원",
+          "views": 4597
+        },
+        {
+          "title": "한국교육방송공사",
+          "views": 4065
+        },
+        {
+          "title": "한효주",
+          "views": 3206
+        },
+        {
+          "title": "조희대",
+          "views": 2642
+        },
+        {
+          "title": "정대석",
+          "views": 2523
         },
         {
           "title": "박진영 (1994년)",
-          "views": 2312
+          "views": 2318
         }
       ]
     }
