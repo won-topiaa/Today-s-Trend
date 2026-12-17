@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-17T03:49:06.608Z",
+  "updated": "2026-12-17T12:01:34.186Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-17T03:49:06.608Z",
+      "fetched": "2026-12-17T12:01:34.186Z",
       "items": [
         {
-          "title": "산타",
+          "title": "교통망",
+          "traffic": "200+",
+          "context": "고흥~광주, 대전~제천… 고속道 23개 새로 뚫는다"
+        },
+        {
+          "title": "한파",
+          "traffic": "500+",
+          "context": "전주시, 한파 대비 '취약계층 방문 건강관리' 강화한다"
+        },
+        {
+          "title": "두산 베어스",
+          "traffic": "200+",
+          "context": "NPB 1군 '0경기' 방출→韓 전반기 ERA 8.10→후반기 1.58 '극적 반등'…24세 좌완 반전 스토리, 日 현지도 주목"
+        },
+        {
+          "title": "윤석민",
+          "traffic": "200+",
+          "context": "류현진 \"LA다저스 계약 마감 20초 남기고 65억 더 얹어\"...특급 조항까지 ('라스')"
+        },
+        {
+          "title": "england vs south africa",
           "traffic": "100+",
-          "context": "“엄마, 산타 없는 거 다 알아”…친구들이 다 알려준다, 언제?"
+          "context": "South Africa v England: first men’s cricket Test, day one – live"
         },
         {
-          "title": "유엔 결의",
-          "traffic": "200+",
-          "context": null
-        },
-        {
-          "title": "남편",
+          "title": "장윤정",
           "traffic": "5000+",
-          "context": "아내 폭행 부인하더니…\"여자 때리는 쓰레기 아냐, 멱살은 잡았다\""
+          "context": "'딸 언급하며 3천만원 사기' 장윤정 모친 항소심 기각"
         },
         {
-          "title": "김",
+          "title": "울산 현대모비스 대 원주 db",
+          "traffic": "1000+",
+          "context": "◇오늘의 경기(17일)"
+        },
+        {
+          "title": "배두나",
           "traffic": "500+",
-          "context": "대한민국이 놓치고 있는 숨은 명장들… 안성 공도 ‘약손김사부’, 그 손끝에서 K웰니스의 미래를 보다"
+          "context": "배두나, 월드스타 자부심…\"입국심사서 그냥 알아봐\""
         },
         {
-          "title": "보스턴다이내믹스",
-          "traffic": "200+",
-          "context": "퀄컴 \"드래곤윙으로 피지컬 AI 시대 '로봇 두뇌' 주도\""
+          "title": "india national cricket team vs sri lanka national cricket team",
+          "traffic": "100+",
+          "context": "Ind vs SL 2nd ODI LIVE - Rohit's 179, defensive bowling levels the series"
         },
         {
-          "title": "건설업",
-          "traffic": "200+",
-          "context": "좁아진 취업문…신규채용 일자리 3년 새 70만개 줄었다"
-        },
-        {
-          "title": "안랩",
-          "traffic": "200+",
-          "context": "안철수 자산 1년 새 4000억 불어났다…비결은 바로 ‘안랩’"
-        },
-        {
-          "title": "패스 오브 엑자일 2",
-          "traffic": "200+",
-          "context": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시"
-        },
-        {
-          "title": "대동",
-          "traffic": "500+",
-          "context": "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진"
-        },
-        {
-          "title": "펄어비스",
-          "traffic": "200+",
-          "context": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 장초반 11% 하락"
+          "title": "ตรวจหวย",
+          "traffic": "1000+",
+          "context": "LIVE ชมถ่ายทอดสด ผลการออกสลากกินแบ่งรัฐบาล 17 ธันวาคม 2569"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-17T03:49:06.608Z",
+      "fetched": "2026-12-17T12:01:34.186Z",
       "items": [
         {
           "title": "Love Options",
@@ -80,75 +80,75 @@
           "artist": "A2O & A2O LITE"
         },
         {
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
           "title": "KISS N TELL",
           "artist": "aespa"
         },
         {
-          "title": "꿈꾸던 어른이 되었나요?",
-          "artist": "머무르"
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "artist": "식케이 & 릴 모쉬핏"
         },
         {
           "title": "With",
           "artist": "리센느"
         },
         {
+          "title": "꿈꾸던 어른이 되었나요?",
+          "artist": "머무르"
+        },
+        {
           "title": "REDRED",
           "artist": "코르티스"
         },
         {
-          "title": "RUDE!",
-          "artist": "Hearts2Hearts"
+          "title": "Heavy Serenade",
+          "artist": "NMIXX"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-17T03:49:06.608Z",
+      "fetched": "2026-12-17T12:01:34.186Z",
       "items": [
         {
           "title": "문화방송",
-          "views": 15185
+          "views": 15138
         },
         {
           "title": "한국방송공사",
-          "views": 10904
-        },
-        {
-          "title": "한준호 (정치인)",
-          "views": 8645
+          "views": 12789
         },
         {
           "title": "에펨코리아",
-          "views": 7816
+          "views": 6660
         },
         {
-          "title": "차정원",
-          "views": 4597
+          "title": "한준호 (정치인)",
+          "views": 4496
         },
         {
           "title": "한국교육방송공사",
-          "views": 4065
+          "views": 4340
         },
         {
-          "title": "한효주",
-          "views": 3206
+          "title": "차정원",
+          "views": 3034
         },
         {
-          "title": "조희대",
-          "views": 2642
+          "title": "김선근",
+          "views": 2695
+        },
+        {
+          "title": "배두나",
+          "views": 2633
         },
         {
           "title": "정대석",
-          "views": 2523
+          "views": 2547
         },
         {
-          "title": "박진영 (1994년)",
-          "views": 2318
+          "title": "조희대",
+          "views": 1969
         }
       ]
     }
