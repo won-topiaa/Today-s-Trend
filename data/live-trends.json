@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-16T20:32:10.932Z",
+  "updated": "2026-12-17T03:49:06.608Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-16T20:32:10.932Z",
+      "fetched": "2026-12-17T03:49:06.608Z",
       "items": [
         {
-          "title": "리버풀 대 본머스",
-          "traffic": "1000+",
-          "context": "[오피셜 유력] 경악! 리버풀 완전 망했다! '월드클래스 센턱백' 반 다이크, EPL 결장 가능성 높다! 바르콜라, 맥알리스터는 징계로 출전 불가"
-        },
-        {
-          "title": "psg",
+          "title": "산타",
           "traffic": "100+",
-          "context": "PSG : Vitinha sacré meilleur joueur de la Coupe Intercontinentale"
+          "context": "“엄마, 산타 없는 거 다 알아”…친구들이 다 알려준다, 언제?"
         },
         {
-          "title": "sk스퀘어",
-          "traffic": "100+",
-          "context": "SK하이닉스가 잘나가니 '돈방석'…다시 '황제주' 노리는 종목 [분석+]"
-        },
-        {
-          "title": "psg vs mamelodi sundowns",
-          "traffic": "500+",
-          "context": "Paris St-Germain 2-0 Mamelodi Sundowns: European champions win Intercontinental Cup"
-        },
-        {
-          "title": "알파이하 대 알나스르",
-          "traffic": "1000+",
-          "context": "Video: Ronaldo scolds Al-Nassr players before Al-Shabab clash!"
-        },
-        {
-          "title": "에어부산",
-          "traffic": "100+",
-          "context": "겨울비도 막지 못한 이웃사랑… 연탄 나눔 나선 에스와이행복나눔재단"
-        },
-        {
-          "title": "psg 대 마멜로디 선다운즈",
-          "traffic": "5000+",
-          "context": "PSG, 인터콘티넨털컵 2연패 도전…마멜로디와 결승 격돌"
-        },
-        {
-          "title": "근로장려금",
+          "title": "유엔 결의",
           "traffic": "200+",
-          "context": "근로·자녀장려금 17일 지급... 금액 조회 방법은?"
+          "context": null
         },
         {
-          "title": "양현종",
-          "traffic": "100+",
-          "context": "“20초 남기고 600만 달러 더”…류현진이 밝힌 다저스 협상 비화"
+          "title": "남편",
+          "traffic": "5000+",
+          "context": "아내 폭행 부인하더니…\"여자 때리는 쓰레기 아냐, 멱살은 잡았다\""
         },
         {
-          "title": "대학",
-          "traffic": "1000+",
-          "context": "교육부, 문과·예체능 AI 교육에 132억원 투입…지원 대학 40곳으로 확대"
+          "title": "김",
+          "traffic": "500+",
+          "context": "대한민국이 놓치고 있는 숨은 명장들… 안성 공도 ‘약손김사부’, 그 손끝에서 K웰니스의 미래를 보다"
+        },
+        {
+          "title": "보스턴다이내믹스",
+          "traffic": "200+",
+          "context": "퀄컴 \"드래곤윙으로 피지컬 AI 시대 '로봇 두뇌' 주도\""
+        },
+        {
+          "title": "건설업",
+          "traffic": "200+",
+          "context": "좁아진 취업문…신규채용 일자리 3년 새 70만개 줄었다"
+        },
+        {
+          "title": "안랩",
+          "traffic": "200+",
+          "context": "안철수 자산 1년 새 4000억 불어났다…비결은 바로 ‘안랩’"
+        },
+        {
+          "title": "패스 오브 엑자일 2",
+          "traffic": "200+",
+          "context": "‘패스 오브 엑자일 2(Path of Exile 2)’, DLSS 및 Reflex 지원과 함께 12월 11일 출시"
+        },
+        {
+          "title": "대동",
+          "traffic": "500+",
+          "context": "대동, 조성우·유용규도 떠난다…부사장단 5명 전원 퇴진"
+        },
+        {
+          "title": "펄어비스",
+          "traffic": "200+",
+          "context": "[특징주] 차기작 업데이트 영상 공개한 펄어비스, 장초반 11% 하락"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-16T20:32:10.932Z",
+      "fetched": "2026-12-17T03:49:06.608Z",
       "items": [
         {
           "title": "Love Options",
@@ -88,12 +88,12 @@
           "artist": "aespa"
         },
         {
-          "title": "With",
-          "artist": "리센느"
-        },
-        {
           "title": "꿈꾸던 어른이 되었나요?",
           "artist": "머무르"
+        },
+        {
+          "title": "With",
+          "artist": "리센느"
         },
         {
           "title": "REDRED",
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-16T20:32:10.932Z",
+      "fetched": "2026-12-17T03:49:06.608Z",
       "items": [
         {
           "title": "문화방송",
