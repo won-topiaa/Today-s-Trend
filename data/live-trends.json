@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-18T11:44:14.676Z",
+  "updated": "2026-12-18T17:02:29.038Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-18T11:44:14.676Z",
+      "fetched": "2026-12-18T17:02:29.038Z",
       "items": [
         {
-          "title": "사업",
-          "traffic": "1000+",
-          "context": "SK스퀘어, FSK L&S 지분 768억원에 SK네트웍스 매각"
-        },
-        {
-          "title": "배우자",
-          "traffic": "500+",
-          "context": "키? 재산? 나이?…’희망 배우자 스펙’ 1순위 물어보니"
-        },
-        {
-          "title": "로벤",
-          "traffic": "200+",
-          "context": null
-        },
-        {
-          "title": "kbs",
-          "traffic": "200+",
-          "context": null
-        },
-        {
-          "title": "박동원",
-          "traffic": "2000+",
-          "context": "'아무리 GG 포수 있다지만' FA 최재훈, 장기전 불가피? 한화도 베테랑은 필요한데"
-        },
-        {
-          "title": "천천히 강렬하게",
-          "traffic": "2000+",
-          "context": "흥행은 ‘천천히’, 논란은 ‘강렬하게’…노희경의 아쉬운 귀환 [한현정의 직구리뷰]"
-        },
-        {
-          "title": "남희석",
+          "title": "황인범",
           "traffic": "100+",
-          "context": "남희석 둘째 딸, 서울대·이대 동시 합격…자식 농사 '대박'"
+          "context": "포르투 황인범, 컵대회서 2도움‥팀은 8강 진출"
         },
         {
-          "title": "가요대축제",
-          "traffic": "500+",
-          "context": "이수만, 오늘 KBS '가요대축제' 등장…개회사로 개막 선포"
+          "title": "앤트로픽 주가",
+          "traffic": "100+",
+          "context": "엔비디아, 해외 클라우드에 '칩 임대·수익공유' 제시...시간당 5달러"
         },
         {
-          "title": "임은정",
-          "traffic": "1000+",
-          "context": "임은정, 한준호 행안부 장관 임명 전 \"대통령님 말려달라\""
+          "title": "아들",
+          "traffic": "200+",
+          "context": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”"
         },
         {
-          "title": "2호선",
-          "traffic": "1000+",
-          "context": "서울 지하철 2호선 신호장애로 퇴근길 혼란 극심…복구는 완료"
+          "title": "김포시",
+          "traffic": "200+",
+          "context": null
+        },
+        {
+          "title": "gta",
+          "traffic": "100+",
+          "context": "New GTA 6 Money Glitch Is the Easiest One Yet"
+        },
+        {
+          "title": "roblox replay",
+          "traffic": "100+",
+          "context": "Roblox sees rapid growth in adult users, making up one-third"
+        },
+        {
+          "title": "해병대 교육훈련단",
+          "traffic": "200+",
+          "context": "포항문화재단, 해병대 교육훈련단과 장병 문화예술 향유 맞손"
+        },
+        {
+          "title": "이하늬",
+          "traffic": "200+",
+          "context": "이하늬, 둘째 임신 중 D라인 포착…‘천천히 강렬하게’ 촬영 현장 공개"
+        },
+        {
+          "title": "일본 지진",
+          "traffic": "200+",
+          "context": "[속보] 日 홋카이도 인근 해역서 규모 7.2 지진 발생"
+        },
+        {
+          "title": "경상북도",
+          "traffic": "100+",
+          "context": "경북도, 올해 투자유치 13조원 달성…7개사 시상"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-18T11:44:14.676Z",
+      "fetched": "2026-12-18T17:02:29.038Z",
       "items": [
         {
           "title": "Love Options",
@@ -108,47 +108,47 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-18T11:44:14.676Z",
+      "fetched": "2026-12-18T17:02:29.038Z",
       "items": [
         {
           "title": "문화방송",
-          "views": 15138
+          "views": 15218
         },
         {
           "title": "한국방송공사",
-          "views": 12789
+          "views": 11164
         },
         {
-          "title": "에펨코리아",
-          "views": 6660
+          "title": "리치 (가수)",
+          "views": 7291
+        },
+        {
+          "title": "장미자",
+          "views": 5400
         },
         {
           "title": "한준호 (정치인)",
-          "views": 4496
+          "views": 4176
+        },
+        {
+          "title": "전인화",
+          "views": 3935
+        },
+        {
+          "title": "박웅",
+          "views": 3926
         },
         {
           "title": "한국교육방송공사",
-          "views": 4340
-        },
-        {
-          "title": "차정원",
-          "views": 3034
-        },
-        {
-          "title": "김선근",
-          "views": 2695
-        },
-        {
-          "title": "배두나",
-          "views": 2633
-        },
-        {
-          "title": "정대석",
-          "views": 2547
+          "views": 3878
         },
         {
           "title": "조희대",
-          "views": 1969
+          "views": 2832
+        },
+        {
+          "title": "김선근",
+          "views": 2659
         }
       ]
     }
