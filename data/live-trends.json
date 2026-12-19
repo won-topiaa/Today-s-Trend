@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-19T11:12:02.652Z",
+  "updated": "2026-12-19T16:12:44.537Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-19T11:12:02.652Z",
+      "fetched": "2026-12-19T16:12:44.537Z",
       "items": [
         {
-          "title": "장재인",
-          "traffic": "100+",
-          "context": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창"
-        },
-        {
-          "title": "김정현 아나운서",
-          "traffic": "100+",
-          "context": "\"당연한 얘기를 MBC는 못하나\"…소신 발언한 김정현 MBC 아나운서"
-        },
-        {
-          "title": "구성환",
-          "traffic": "100+",
-          "context": "구성환, '13살 차' 노재원과 친구 됐다…남다른 친화력 눈길 (나혼산)"
-        },
-        {
-          "title": "민혜연",
-          "traffic": "100+",
-          "context": "주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백"
-        },
-        {
-          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
-          "traffic": "500+",
-          "context": "Rohit Sharma, unshackled"
-        },
-        {
-          "title": "sri lanka vs india",
-          "traffic": "2000+",
-          "context": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd ODI"
-        },
-        {
-          "title": "리센느",
-          "traffic": "1000+",
-          "context": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”"
-        },
-        {
-          "title": "수원 kt 대 창원 lg",
-          "traffic": "1000+",
-          "context": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결"
-        },
-        {
-          "title": "메르스",
-          "traffic": "100+",
-          "context": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망"
-        },
-        {
-          "title": "대구 도시철도 1호선",
+          "title": "엄지성",
           "traffic": "200+",
-          "context": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?"
+          "context": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고"
+        },
+        {
+          "title": "남현희",
+          "traffic": "100+",
+          "context": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명"
+        },
+        {
+          "title": "노리치 시티 대 울브스",
+          "traffic": "1000+",
+          "context": "Norwich City v Wolverhampton Wanderers: Championship stats & head-to-head"
+        },
+        {
+          "title": "이영애",
+          "traffic": "2000+",
+          "context": "구찌, 배우 이영애 브랜드 앰버서더로 선정"
+        },
+        {
+          "title": "듄: 파트 3",
+          "traffic": "100+",
+          "context": "중국서 ‘듄: 파트 3’ 시사회 취소 잇따라···정식 개봉도 ‘불투명’ 무슨 일?"
+        },
+        {
+          "title": "맨 시티 대 헐 시티",
+          "traffic": "5000+",
+          "context": "Premier League: Haaland heads Man City ahead against Hull and Bournemouth lead"
+        },
+        {
+          "title": "아우크스부르크 대 파더보른",
+          "traffic": "200+",
+          "context": "Augsburg vs Paderborn: German Bundesliga stats & head-to-head"
+        },
+        {
+          "title": "국가교육위원회",
+          "traffic": "200+",
+          "context": "국교위 '교원 정치기본권 제외'에 13개 단체 \"'입틀막' 교육은 허구\""
+        },
+        {
+          "title": "아옳이",
+          "traffic": "5000+",
+          "context": "아옳이, 백화점 브랜드 90% 할인 내걸었다가 ‘역풍’…“본인들도 안 입을 옷 팔지 마세요”"
+        },
+        {
+          "title": "의왕시장",
+          "traffic": "100+",
+          "context": "[예산소식]온 국민 대상 올해 빛낸 10대 예산뉴스 선정 등"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-19T11:12:02.652Z",
+      "fetched": "2026-12-19T16:12:44.537Z",
       "items": [
         {
           "title": "Love Options",
@@ -100,55 +100,55 @@
           "artist": "NMIXX"
         },
         {
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "artist": "식케이 & 릴 모쉬핏"
+          "title": "Ling Ling",
+          "artist": "검정치마"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-19T11:12:02.652Z",
+      "fetched": "2026-12-19T16:12:44.537Z",
       "items": [
         {
           "title": "문화방송",
-          "views": 15218
+          "views": 13162
         },
         {
           "title": "한국방송공사",
-          "views": 11164
-        },
-        {
-          "title": "리치 (가수)",
-          "views": 7291
-        },
-        {
-          "title": "장미자",
-          "views": 5400
-        },
-        {
-          "title": "한준호 (정치인)",
-          "views": 4176
-        },
-        {
-          "title": "전인화",
-          "views": 3935
-        },
-        {
-          "title": "박웅",
-          "views": 3926
-        },
-        {
-          "title": "한국교육방송공사",
-          "views": 3878
+          "views": 10247
         },
         {
           "title": "조희대",
-          "views": 2832
+          "views": 5742
         },
         {
-          "title": "김선근",
-          "views": 2659
+          "title": "한국교육방송공사",
+          "views": 3649
+        },
+        {
+          "title": "차정원",
+          "views": 3453
+        },
+        {
+          "title": "한준호 (정치인)",
+          "views": 2582
+        },
+        {
+          "title": "스윗 소로우",
+          "views": 2497
+        },
+        {
+          "title": "전용기",
+          "views": 2333
+        },
+        {
+          "title": "장미자",
+          "views": 2113
+        },
+        {
+          "title": "박웅",
+          "views": 2065
         }
       ]
     }
