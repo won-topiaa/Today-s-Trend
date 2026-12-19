@@ -1,67 +1,67 @@
 {
-  "updated": "2026-12-18T21:24:25.652Z",
+  "updated": "2026-12-19T02:58:33.104Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-18T21:24:25.652Z",
+      "fetched": "2026-12-19T02:58:33.104Z",
       "items": [
         {
-          "title": "마우리시오 포체티노",
-          "traffic": "100+",
-          "context": "\"강등권? 맨유는 맨유! 우리 구단 진짜 매력적\" 포체티노의 '근자감'...\"맨유의 가치는 돈으로 못 매겨\""
-        },
-        {
-          "title": "트럼프",
+          "title": "벌금",
           "traffic": "500+",
-          "context": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”"
+          "context": "주차단속 피하려 수건으로 번호판 덮은 20대…벌금 100만원"
         },
         {
-          "title": "바이에른 대 베르더",
+          "title": "지제역",
+          "traffic": "100+",
+          "context": "동두천시 범시민 대책위원회 '지역발전 포럼' 열어"
+        },
+        {
+          "title": "노경필",
+          "traffic": "200+",
+          "context": "대법원 들어서는 노경필 법원행정처장"
+        },
+        {
+          "title": "박정훈",
+          "traffic": "100+",
+          "context": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\""
+        },
+        {
+          "title": "삼성 라이온즈",
+          "traffic": "500+",
+          "context": "삼성, '최고 163km' 강속구 투수 마타 영입…외국인 선수 구성 완료"
+        },
+        {
+          "title": "정하원",
+          "traffic": "1000+",
+          "context": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\""
+        },
+        {
+          "title": "주한 미군",
           "traffic": "5000+",
-          "context": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발"
+          "context": "트럼프 주한미군 비용 압박에… 李 “우리 스스로 방어하겠다”"
         },
         {
-          "title": "프로시노네 대 라치오",
-          "traffic": "200+",
-          "context": "Serie A leaders Lazio hit six past Frosinone"
-        },
-        {
-          "title": "라치오",
+          "title": "이명박",
           "traffic": "100+",
-          "context": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골"
+          "context": "MB, 국힘 전·현직 의원과 만찬 “대한민국 위기···이재명 정부 맞서 총공격 나서야”"
         },
         {
-          "title": "황인범",
-          "traffic": "200+",
-          "context": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'"
-        },
-        {
-          "title": "앤트로픽 주가",
-          "traffic": "500+",
-          "context": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러"
-        },
-        {
-          "title": "아들",
-          "traffic": "500+",
-          "context": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”"
-        },
-        {
-          "title": "김포시",
-          "traffic": "200+",
-          "context": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는"
-        },
-        {
-          "title": "gta",
+          "title": "금융위기",
           "traffic": "100+",
-          "context": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'"
+          "context": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\""
+        },
+        {
+          "title": "도널드 j. 트럼프",
+          "traffic": "500+",
+          "context": "백악관에 '마가 여전사' 영입…트럼프 충성파 보강"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-18T21:24:25.652Z",
+      "fetched": "2026-12-19T02:58:33.104Z",
       "items": [
         {
           "title": "Love Options",
@@ -108,7 +108,7 @@
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-18T21:24:25.652Z",
+      "fetched": "2026-12-19T02:58:33.104Z",
       "items": [
         {
           "title": "문화방송",
