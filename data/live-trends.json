@@ -1,79 +1,79 @@
 {
-  "updated": "2026-12-19T02:58:33.104Z",
+  "updated": "2026-12-19T11:12:02.652Z",
   "sources": {
     "google_trends": {
       "label": "구글 급상승 검색어",
       "hint": "지금 한국에서 검색이 급증한 주제입니다.",
-      "fetched": "2026-12-19T02:58:33.104Z",
+      "fetched": "2026-12-19T11:12:02.652Z",
       "items": [
         {
-          "title": "벌금",
-          "traffic": "500+",
-          "context": "주차단속 피하려 수건으로 번호판 덮은 20대…벌금 100만원"
-        },
-        {
-          "title": "지제역",
+          "title": "장재인",
           "traffic": "100+",
-          "context": "동두천시 범시민 대책위원회 '지역발전 포럼' 열어"
+          "context": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창"
         },
         {
-          "title": "노경필",
-          "traffic": "200+",
-          "context": "대법원 들어서는 노경필 법원행정처장"
-        },
-        {
-          "title": "박정훈",
+          "title": "김정현 아나운서",
           "traffic": "100+",
-          "context": "특검, 군검사들 무죄 확정에 작심 비판‥\"영장 진실성 어떻게 담보\""
+          "context": "\"당연한 얘기를 MBC는 못하나\"…소신 발언한 김정현 MBC 아나운서"
         },
         {
-          "title": "삼성 라이온즈",
+          "title": "구성환",
+          "traffic": "100+",
+          "context": "구성환, '13살 차' 노재원과 친구 됐다…남다른 친화력 눈길 (나혼산)"
+        },
+        {
+          "title": "민혜연",
+          "traffic": "100+",
+          "context": "주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백"
+        },
+        {
+          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
           "traffic": "500+",
-          "context": "삼성, '최고 163km' 강속구 투수 마타 영입…외국인 선수 구성 완료"
+          "context": "Rohit Sharma, unshackled"
         },
         {
-          "title": "정하원",
+          "title": "sri lanka vs india",
+          "traffic": "2000+",
+          "context": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd ODI"
+        },
+        {
+          "title": "리센느",
           "traffic": "1000+",
-          "context": "한국 선수 또 미트윌란 가나…\"서울 유망주 정하원 영입 임박\""
+          "context": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”"
         },
         {
-          "title": "주한 미군",
-          "traffic": "5000+",
-          "context": "트럼프 주한미군 비용 압박에… 李 “우리 스스로 방어하겠다”"
+          "title": "수원 kt 대 창원 lg",
+          "traffic": "1000+",
+          "context": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결"
         },
         {
-          "title": "이명박",
+          "title": "메르스",
           "traffic": "100+",
-          "context": "MB, 국힘 전·현직 의원과 만찬 “대한민국 위기···이재명 정부 맞서 총공격 나서야”"
+          "context": "중국서 11년 만에 메르스 발생‥확진자 3명 중 1명 사망"
         },
         {
-          "title": "금융위기",
-          "traffic": "100+",
-          "context": "월가 \"아시아, AI發 금융위기 위협…韓·대만 우려\""
-        },
-        {
-          "title": "도널드 j. 트럼프",
-          "traffic": "500+",
-          "context": "백악관에 '마가 여전사' 영입…트럼프 충성파 보강"
+          "title": "대구 도시철도 1호선",
+          "traffic": "200+",
+          "context": "R]대구 도시철도 1호선, 경북 영천 도심까지 연장?..1,2호선 서쪽 연장은?"
         }
       ]
     },
     "apple_music": {
       "label": "애플뮤직 인기곡",
       "hint": "요즘 젊은 층이 실제로 많이 듣는 노래입니다.",
-      "fetched": "2026-12-19T02:58:33.104Z",
+      "fetched": "2026-12-19T11:12:02.652Z",
       "items": [
         {
           "title": "Love Options",
           "artist": "베스티"
         },
         {
-          "title": "Love is Blind",
-          "artist": "코드 쿤스트 & 정국"
-        },
-        {
           "title": "체포하겠어",
           "artist": "아일릿"
+        },
+        {
+          "title": "Love is Blind",
+          "artist": "코드 쿤스트 & 정국"
         },
         {
           "title": "NEON",
@@ -92,23 +92,23 @@
           "artist": "리센느"
         },
         {
-          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
-          "artist": "식케이 & 릴 모쉬핏"
-        },
-        {
           "title": "REDRED",
           "artist": "코르티스"
         },
         {
           "title": "Heavy Serenade",
           "artist": "NMIXX"
+        },
+        {
+          "title": "NO FUCKERY (feat. Young B & ARAHEUN)",
+          "artist": "식케이 & 릴 모쉬핏"
         }
       ]
     },
     "wikipedia": {
       "label": "위키백과 많이 본 문서",
       "hint": "어제 하루 사람들이 많이 찾아본 인물·작품·사건입니다.",
-      "fetched": "2026-12-19T02:58:33.104Z",
+      "fetched": "2026-12-19T11:12:02.652Z",
       "items": [
         {
           "title": "문화방송",
